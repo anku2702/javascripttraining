@@ -1,0 +1,10 @@
+let fullName = "Ankush Kalbande";
+let role = "Test_Automation_Lead";
+let yearsOfExperience = 14;
+let bankingToolUse = "Finacle";
+let learningGoal = "To automate repetitive account checks";
+console.log("Name is: " + fullName);
+console.log("Role is: " + role);
+console.log("Years of Experience is :" + yearsOfExperience);
+console.log("Banking tool used in my Project is :" + bankingToolUse);
+console.log("My Learning Goal is :" + learningGoal);

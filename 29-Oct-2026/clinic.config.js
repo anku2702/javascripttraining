@@ -1,0 +1,15 @@
+let stageEnv = "https://navajivanstage.com";
+let pdnEnv = "https://navajivanstage.com";
+const clinicName = "NavJivan";
+//clinicName = "NavJivan12";
+const apiUrl = "https://navjivan_hospital.com";
+//apiUrl = "https://navjivan_hospital1.com";
+let number_Nurse_Today = 10;
+//const number_Nurse_Today = "10";
+//number_Nurse_Today = "12";
+let todaysDate = 20261029;
+console.log(clinicName);
+console.log(apiUrl);
+console.log(stageEnv);
+console.log(number_Nurse_Today);
+console.log(todaysDate);
